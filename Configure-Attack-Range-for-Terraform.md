@@ -4,6 +4,7 @@
 3. Generate a ssh keypair with `ssh-keygen`
 4. Import key pair under the name attack-range-key-pair into AWS under EC2/Network & Security/Key Pairs. For more information visit the [documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) of AWS. 
 5. (optional) Adapt the terraform variables under [terraform/terraform.tfvars](https://github.com/splunk/attack_range/blob/develop/terraform/terraform.tfvars.example)
+6. `virtualenv -p python3 venv && source venv/bin/activate && pip install -r requirements.txt` create virtualenv and install requirements
 
 ## Linux
 
