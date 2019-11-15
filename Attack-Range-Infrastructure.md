@@ -9,3 +9,4 @@ Installed components:
 
 Indexes:
 - main: Windows Event Logs, Sysmon Logs
+
