@@ -8,3 +8,4 @@ Installed components:
 - [Splunk CIM APP](https://splunkbase.splunk.com/app/1621/)
 
 Indexes:
+- main: Windows Event Logs, Sysmon Logs
