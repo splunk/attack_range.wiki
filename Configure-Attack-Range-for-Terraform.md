@@ -1,6 +1,6 @@
 
 1. `brew install terraform` install Terraform CLI on OSX [other platforms](https://www.terraform.io/downloads.html)
-2. Run Terraform init `cd terraform && terraform`  
+2. Run Terraform init `cd terraform && terraform init`  
 3. Set up Terraform with AWS as described in this [tutorial](https://blog.gruntwork.io/an-introduction-to-terraform-f17df9c6d180)
 4. `brew install awscli`  install and configure AWS CLI on OSX otherwise see: [guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
 5. Generate a ssh keypair with `ssh-keygen`
