@@ -24,7 +24,7 @@ splunk_stream_ta = Splunk_TA_stream.zip
 splunk_stream_app = splunk-stream_713.tgz
 splunk_cim_app = splunk-common-information-model-cim_4130.tgz
 splunk_escu_app = DA-ESS-ContentUpdate-v1.0.41.tar.gz
-
+splunk_asx_app = Splunk_Analytic_Story_Execution-latest.tar.gz
 
 [simulation]
 simulation_engine = atomic_red_team
@@ -48,3 +48,4 @@ simulation_technique = ''
 - splunk_stream_app: name of the Steam APP
 - splunk_cim_app: name of the Common Information Model (CIM) APP
 - splunk_escu_app: name of the Enterprise Security Content Update (ESCU) APP
+- splunk_asx_app: name of the Analytics Story Execution (ASX) APP
