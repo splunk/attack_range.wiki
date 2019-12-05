@@ -1,8 +1,8 @@
-### prerequisite
+### Prerequisite
 1. `git clone https://github.com/splunk/attack_range && cd attack_range` clone project and cd into the project dir
 2. `virtualenv -p python3 venv && source venv/bin/activate && pip install -r requirements.txt` create virtualenv and install requirements
 
-### terraform configuration
+### Terraform configuration
 1. `brew install terraform` install Terraform CLI on OSX [other platforms](https://www.terraform.io/downloads.html)
 2. Run Terraform init `cd terraform && terraform init && cd ..`  
 3. Set up Terraform with AWS as described in this [tutorial](https://blog.gruntwork.io/an-introduction-to-terraform-f17df9c6d180)
@@ -12,4 +12,5 @@
 7. `virtualenv -p python3 venv && source venv/bin/activate && pip install -r requirements.txt` create virtualenv and install requirements
 8. Change splunk_admin_password and win_password in [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) 
 
+#### Notes
 * today we only support deployments into the us-west-2 region in AWS since the AMI's the attack range uses only live there at the moment
