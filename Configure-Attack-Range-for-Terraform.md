@@ -13,3 +13,13 @@
 
 #### Notes
 * today we only support deployments into the us-west-2 region in AWS since the AMI's the attack range uses only live there at the moment
+* If you are creating a CLI account for your AWS CLI configuration (step 3) we recommend to assign the `arn:aws:iam::aws:policy/AdministratorAccess` policy. AKA ```{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+        }
+    ]
+}```
