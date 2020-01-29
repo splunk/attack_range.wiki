@@ -16,6 +16,21 @@ You can download the trial Enterprise trial here: https://www.microsoft.com/en-u
 * Use virtualbox to create a new virtual machine, make sure that it uses the VHD format (The OS is 20 gigabyte).
 * Install the Windows 10 image onto it.
 * Make sure to set a username password on the administrator account otherwise cannot connect trough remote desktop.
+* Create an adminstrator user with the name **admin** and the password **admin**
+* Change the ethernet connection profile to private
+* Add firewall rules for winrm:
+````
+netsh advfirewall firewall add rule name="WinRM 5985" protocol=TCP dir=in localport=5985 action=allow
+netsh advfirewall firewall add rule name="WinRM 5986" protocol=TCP dir=in localport=5986 action=allow
+````
+* Configure winrm
+````
+winrm quickconfig -q
+winrm set winrm/config/winrs '@{MaxMemoryPerShellMB="300"}'
+winrm set winrm/config '@{MaxTimeoutms="1800000"}'
+winrm set winrm/config/service '@{AllowUnencrypted="true"}'
+winrm set winrm/config/service/auth '@{Basic="true"}'
+````
 * Start -> Allow remote access to your computer
    * Allow remote connections to this computer
 * Install ec2 configure service http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/UsingConfig_Install.html
@@ -36,7 +51,7 @@ Move to the folder you store the virtual machine file and upload the virtual ima
 
 ````bash
 cd myvmfolder
-aws s3 cp codexaws.vhd s3://peterforgacs --region eu-central-1
+aws s3 cp windows10.vhd s3://ami-windows10 
 ````
 
 # Configuration files
@@ -116,7 +131,7 @@ Create a configuration file on your computer called containers.json.
 Replace bucketname and myimage.vhd with your bucket and image name.
 
 ````json
-[{ "Description": "Windows 10 Base Install", "Format": "vhd", "UserBucket": { "S3Bucket": "peterforgacs", "S3Key": "codexaws.vhd" } }]
+[{ "Description": "Windows 10 Base Install", "Format": "vhd", "UserBucket": { "S3Bucket": "ami-windows10", "S3Key": "windows10.vhd" } }]
 ````
 
 # Create EC2 AMI from S3 VHD image
@@ -135,4 +150,6 @@ aws ec2 describe-import-image-tasks --region eu-central-1
 When the import status is completed you can head to the EC2 console and select the correct region.
 
 # Update the Attack Range Configuration
-...
+* Add the ami name into attack_range.conf to the option windows_client_os, e.g. windows_client_os = import-ami-0e5a092cc20dbb992
+
+
