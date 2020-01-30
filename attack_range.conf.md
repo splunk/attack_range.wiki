@@ -164,7 +164,9 @@ windows_client_private_ip = 10.0.1.9
 
 windows_client_os = Windows_10
 # specify the windows server operating System
-# Currently only Windows_10 is supported
+# for mode Vagrant use Windows-10
+# for mode terraform specify the ami name
+# instructions to upload your own Windows 10 ami can be found in the wiki
 
 windows_client_join_domain = 1
 # specify if the windows client should join the windows domain
