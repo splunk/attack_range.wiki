@@ -1,6 +1,5 @@
 # Access
-The Web UI of the Splunk Server can be accessed over Port 8000:
-..picture..
+The Web UI of the Splunk Server can be accessed over Port 8000.
 
 # Apps
 The Splunk Server comes with the following Apps pre-installed and configured:
