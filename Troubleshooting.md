@@ -23,7 +23,7 @@ Check what the actual error is for by running vagrant:
 
 `cd vagrant && vagrant up`
 
-and post the results into a new [issue](https://github.com/splunk/attack_range/issues), but most errors are self explanatory for example the one above was due to a Splunk instance running on the same host listening on port 8000:
+and post the results into a new [issue](https://github.com/splunk/attack_range/issues). Most errors are due to some conflict with the host. For example the one above was due to a Splunk instance running on the same host listening on port 8000:
 
 ```attack_range/vagrant on  add_bots!]
 └── # vagrant up
