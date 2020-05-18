@@ -15,3 +15,5 @@ and
 
 which gets us to `~2 linux machines and ~2 windows machines` running on EC2. You can see the cost estimates on AWS for this kind of deployment below:
 Generated a AWS estimate that assumes a weekly sporadic workloads of 3 hours at a time:
+
+https://calculator.aws/#/estimate?id=4ac679de78a1c8f9d1ee917d511e004ca87afc3e
