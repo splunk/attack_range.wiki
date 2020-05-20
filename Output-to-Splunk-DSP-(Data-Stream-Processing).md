@@ -35,5 +35,16 @@ Then just [build](https://github.com/splunk/attack_range#build-attack-range) an 
 This feature works by simply placing a `outputs.conf` file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
 
 ```
+/opt/splunk/etc/apps/dsp_outputs_app$ cat local/outputs.conf
+[tcpout]
+defaultGroup=dsp
+
+
+[tcpout:dsp]
+server=54.201.x.x:30001,54.202.x.x:30001,
+clientCert=/opt/splunk/etc/apps/dsp_outputs_app/client.pem
+sslVerifyServerCert=false
+useACK=true
+indexAndForward = true
 ```
 
