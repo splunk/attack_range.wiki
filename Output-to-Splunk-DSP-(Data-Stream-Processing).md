@@ -12,6 +12,28 @@ To configure DSP in the attack range follow these steps:
 2. edit attack_range.conf `dsp_node` parameters, to `dsp_node = <ip_of_node1> , <ip_of_node2>, <ip_of_nodex>`  add nodes to forward data to.
 3. edit attack_range.conf `dsp_client_cert_path` parameters, and include the path of the certificate generated from these [instructions](https://docs.splunk.com/Documentation/DSP/latest/Data/Forwarder#Create_a_self-signed_certificate)
 
-example section:
-Then just build an attack_range via
+example configuration section:
+
+```
+[dsp]
+install_dsp = 1
+# specify whether enable DSP output in Splunk or not
+
+dsp_client_cert_path = attack_range-keys.pem
+# specify the certificate path for the DSP client. A certificate must be generated using the following instructions:
+# https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Configure_your_forwarder_to_use_the_client_certificate
+# specifically the path to the generated my_forwarder-keys.pem
+
+dsp_node = 54.202.x.x, 54.186.x.x
+# specify a comma delimited list of DSP nodes to forward data to.
+# Please verify that your attack_range network can connect to port 30001
+```
+
+Then just [build](https://github.com/splunk/attack_range#build-attack-range) an attack_range.
+
+## How does it work
+This feature works by simply placing a `outputs.conf` file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
+
+```
+```
 
