@@ -32,7 +32,7 @@ dsp_node = 54.202.x.x,54.186.x.x
 Then just [build](https://github.com/splunk/attack_range#build-attack-range) an attack_range.
 
 ## How does it work
-This feature works by simply placing a `outputs.conf` file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
+This feature works by simply placing a [`outputs.conf`](https://github.com/splunk/attack_range/blob/dsp_integration/ansible/roles/search_head/templates/outputs.conf.j2) file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
 
 ```
 /opt/splunk/etc/apps/dsp_outputs_app$ cat local/outputs.conf
