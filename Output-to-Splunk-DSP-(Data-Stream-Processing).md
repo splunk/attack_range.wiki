@@ -10,7 +10,7 @@ The attack_range can be configured in order to foward any events indexed by the 
 To configure DSP in the attack range follow these steps:
 1. edit attack_range.conf `dsp_install` parameters, to `install_dsp = 1` to enable DSP 
 2. edit attack_range.conf `dsp_node` parameters, to `dsp_node = <ip_of_node1>,<ip_of_node2>,<ip_of_nodex>`  add nodes to forward data to.
-3. edit attack_range.conf `dsp_client_cert_path` parameters, and include the path of the certificate generated from these [instructions](https://docs.splunk.com/Documentation/DSP/latest/Data/Forwarder#Create_a_self-signed_certificate)
+3. edit attack_range.conf `dsp_client_cert_path` parameters, and include the path and file name relative to the attac_range folder of the certificate generated from these [instructions](https://docs.splunk.com/Documentation/DSP/latest/Data/Forwarder#Create_a_self-signed_certificate). For example `dsp_client_cert_path = dsp-client-cert.pem` when the file is under `attack_range/dsp-client-cert.pem`
 
 example configuration section:
 
