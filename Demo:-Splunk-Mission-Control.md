@@ -34,4 +34,4 @@ When the attack range is successfully built, the following occurs:-
 6. Lateral movement with PsExec
 7. Copy malicious putty.exe to domain controller
 
-All the logs from various endpoint are indexed in the Splunk Server when you can configure various detection searches to create `notable` events, which can then be forwarded to Splunk Mission Control.
+All the logs from various endpoint are indexed in the Splunk Server when you can configure various detection searches to create `notable` events, which are then be forwarded to Splunk Mission Control.
