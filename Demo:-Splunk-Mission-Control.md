@@ -24,7 +24,7 @@ windows_client_join_domain = 1
 ```
 You can also find an example of this [attack_range.conf](https://github.com/splunk/attack_range/blob/develop/demos/attack_range.conf)
 
-The [build](https://github.com/splunk/attack_range#build-attack-range) the attack range
+Then [build](https://github.com/splunk/attack_range#build-attack-range) the attack range.
 
 ### Attack Demo Details
 
