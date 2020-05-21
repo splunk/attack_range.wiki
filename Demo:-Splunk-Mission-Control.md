@@ -28,7 +28,7 @@ Then [build](https://github.com/splunk/attack_range#build-attack-range) the atta
 
 ### Attack Demo Details
 
-When the attack range is successfully built, the following occurs:-
+When the attack range is successfully built, an [ansible task](https://github.com/splunk/attack_range/blob/develop/ansible/roles/windows_domain_client/tasks/copy_malicious_putty.yml) automatically runs the attack scenario:-
 
 1. Execution of Malicious .exe (masqueraded as putty.exe)
 2. Reverse HTTP shell to Kali Linux (C&C Server)
