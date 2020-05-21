@@ -22,8 +22,16 @@ windows_server_join_domain = 1
 windows_client_join_domain = 1
 
 ```
+### Attack Demo Details
 
+When the attack range is successfully built, the following occurs:-
 
+1. Execution of Malicious .exe (masqueraded as putty.exe)
+2. Reverse HTTP shell to Kali Linux (C&C Server)
+3. Local user enumeration
+4. Local network enumeration
+5. Credential dumping using Mimikatz and copying SAM
+6. Lateral movement with PsExec
+7. Copy malicious putty.exe to domain controller
 
-
-
+All the logs from various endpoint are indexed in the Splunk Server when you can configure various detection searches to create `notable` events, which can then be forwarded to Splunk Mission Control.
