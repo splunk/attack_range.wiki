@@ -1,1 +1,0 @@
-Mission Control is the new BETA program at Splunk. You can register for it [here](https://www.splunk.com/en_us/form/splunk-mission-control.html)
