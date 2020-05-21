@@ -1,5 +1,3 @@
-# Output to Splunk DSP
-
 The attack_range can be configured in order to foward any events indexed by the Splunk search head to a [Splunk DSP](https://www.splunk.com/en_us/software/stream-processing.html) set's of nodes.  
 
 ### Requirements
