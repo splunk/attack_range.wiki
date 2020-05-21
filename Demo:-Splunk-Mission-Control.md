@@ -22,6 +22,10 @@ windows_server_join_domain = 1
 windows_client_join_domain = 1
 
 ```
+You can also find an example of this [attack_range.conf](https://github.com/splunk/attack_range/blob/develop/demos/attack_range.conf)
+
+The [build](https://github.com/splunk/attack_range#build-attack-range) the attack range
+
 ### Attack Demo Details
 
 When the attack range is successfully built, the following occurs:-
@@ -35,3 +39,4 @@ When the attack range is successfully built, the following occurs:-
 7. Copy malicious putty.exe to domain controller
 
 All the logs from various endpoint are indexed in the Splunk Server when you can configure various detection searches to create `notable` events, which are then be forwarded to Splunk Mission Control.
+
