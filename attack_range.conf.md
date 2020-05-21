@@ -11,7 +11,6 @@ log_level = INFO
 # Sets the log level for the logging
 # Possible values: INFO, ERROR
 
-
 [range_settings]
 key_name = attack-range-key-pair
 # Specify the name of the EC2 key pair name
@@ -140,7 +139,7 @@ install_es = 0
 # possible values: 1, 0
 
 splunk_es_app = splunk-enterprise-security_611.spl
-# Spefify the name of the Splunk Enterprise Security file, which you saved into the apps folder.
+# Specify the name of the Splunk Enterprise Security file, which you saved into the apps folder.
 
 [dsp]
 install_dsp = 0
@@ -160,8 +159,7 @@ install_mission_control = 0
 # specify whether install Mission Control App in Splunk or not
 
 mission_control_app = splunk-connect-for-mission-control-ubuntu-0.0.1181.tgz
-# Spefify the name of the Mission Control App for Splunk, which you saved into the apps folder.
-
+# Specify the name of the Mission Control App for Splunk, which you saved into the apps folder.
 
 [demo]
 run_demo = 0
@@ -170,7 +168,6 @@ run_demo = 0
 demo_scenario = mission_control_malicious_putty
 # Specify the name of the demo you want to run.
 
-
 [simulation]
 art_run_techniques = T1003
 # Specify the run technique of atomic_red_team
@@ -178,7 +175,6 @@ art_run_techniques = T1003
 
 caldera_password = I-l1ke-Attack-Range!
 # specify the caldera password for the user: admin
-
 
 [environment]
 # specify your Attack Range environment by enabling (1) or disabling (0) machines
@@ -204,13 +200,11 @@ windows_client = 0
 # this is only possible for vagrant in the moment
 # possible values: 1, 0
 
-
 [splunk_server]
 # customize the splunk server
 
 splunk_server_private_ip = 10.0.1.2
 # specify the splunk server's private ip
-
 
 [phantom_server]
 # customize the phantom server
@@ -228,7 +222,6 @@ windows_domain_controller_os = Windows_Server-2016-English-Full-Base-*
 # specify the windows domain controller operating System
 # Currently only Windows_Server_2016 is supported
 
-
 [windows_server]
 # customize the windows server
 
@@ -243,13 +236,11 @@ windows_server_join_domain = 0
 # specify if the windows server should join the windows domain
 # possible values: 1, 0
 
-
 [kali_machine]
 # customize the kali machine
 
 kali_machine_private_ip = 10.0.1.6
 # specify the kali machine private ip
-
 
 [windows_client]
 # customize the windows client
