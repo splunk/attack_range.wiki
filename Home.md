@@ -1,11 +1,11 @@
 # Welcome to the attack_range wiki!
 
 ### Getting Started
-* [configuring for terraform](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Terraform)
-* [configuring for vagrant](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Vagrant)
-* [configuring for packer](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Packer)
+* [Configuring for terraform](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Terraform)
+* [Configuring for vagrant](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Vagrant)
+* [Configuring for packer](https://github.com/splunk/attack_range/wiki/Configure-Attack-Range-for-Packer)
 
-Or check out this getting start guide written by a hero in the community @
+Or check out this [getting start guide](https://medium.com/@julian.wieg/splunk-attack-range-in-a-virtualized-ubuntu-guest-vm-guide-c6587f43c15) written by a hero in the community [@JulianWieg](https://twitter.com/JulianWieg)
 ### Environment
 * [Splunk Server](https://github.com/splunk/attack_range/wiki/Splunk-Server)
 
