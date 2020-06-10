@@ -25,12 +25,18 @@ dsp_client_cert_path = attack_range-keys.pem
 dsp_node = 54.202.x.x,54.186.x.x
 # specify a comma delimited list of DSP nodes to forward data to.
 # Please verify that your attack_range network can connect to port 30001
+
+nxlog_url = https://nxlog.co/system/files/products/files/348/nxlog-ce-2.10.2150.msi
+# url to download the nxlog application for collecting and sending event logs in json format
+
 ```
 
 Then just [build](https://github.com/splunk/attack_range#build-attack-range) an attack_range.
 
 ## How does it work
-This feature works by simply placing a [`outputs.conf`](https://github.com/splunk/attack_range/blob/dsp_integration/ansible/roles/search_head/templates/outputs.conf.j2) file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
+This feature works by installing & configuring nxlog (https:/nxlog.co), which allows us to collect the windows event logs (including sysmon if configured) in JSON format as opposed to XML. These events are written to a file and sent to DSP via a Universal Forwarder file monitor.
+
+To get data to DSP, we simply place an [`outputs.conf`](https://github.com/splunk/attack_range/blob/dsp_integration/ansible/roles/search_head/templates/outputs.conf.j2) file on the Splunk server configured to send data to the DSP nodes. Here is an example once deployed:
 
 ```
 /opt/splunk/etc/apps/dsp_outputs_app$ cat local/outputs.conf
