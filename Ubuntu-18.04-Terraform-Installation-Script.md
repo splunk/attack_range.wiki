@@ -16,4 +16,8 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-After execution just run `aws configure` and edit [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf).  
+* generates ssh keys `ssh-keygen` with no passphrase
+* import public key in your AWS region:
+* create an AWS user with programmatic access:
+
+Finally run `aws configure` provide the credentials from the recently created user with programmatic access and edit [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) to include your newly created key, also update the whitelist and password.  
