@@ -17,8 +17,7 @@ pip install -r requirements.txt
 ```
 
 * generates ssh keys `ssh-keygen` with no passphrase
-
-Go to AWS, and select your prefered region
+* go to AWS, and select your prefered region
 * import public key in your AWS region:
 * create an AWS user with programmatic access, **make sure you safe the Access Key ID and AWS Secret Key, we will use it next**:
 
