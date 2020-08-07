@@ -3,7 +3,7 @@ This will build a range automatically in Ubuntu 18.04, specifically tested on th
 ```
 #!/bin/bash
 sudo apt-get update
-sudo apt-get install -y python3-dev python-dev unzip python-pip awscli python-virtualenv
+sudo apt-get install -y python3-dev git python-dev unzip python-pip awscli python-virtualenv
 wget https://releases.hashicorp.com/terraform/0.12.28/terraform_0.12.28_linux_amd64.zip
 unzip terraform_0.12.28_linux_amd64.zip
 sudo mv terraform /usr/local/bin/
