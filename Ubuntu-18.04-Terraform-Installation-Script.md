@@ -17,7 +17,10 @@ pip install -r requirements.txt
 ```
 
 * generates ssh keys `ssh-keygen` with no passphrase
-* import public key in your AWS region:
-* create an AWS user with programmatic access:
 
-Finally run `aws configure` provide the credentials from the recently created user with programmatic access and edit [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) to include your newly created key, also update the whitelist and password.  
+Go to AWS, and select your prefered region
+* import public key in your AWS region:
+* create an AWS user with programmatic access, **make sure you safe the Access Key ID and AWS Secret Key, we will use it next**:
+
+Run `aws configure` provide the credentials from the recently created user with programmatic access and region. 
+Finally edit [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) to include your newly created [key name](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L13), region, and also update the [whitelist](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L17) and [password](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L32).  
