@@ -48,4 +48,4 @@ You can now build your first range using:
 
 `python attack_range.py -a build`
 
-p.s. make sure you destroy your range once you are done with it to not incur further costs. run: `python attack_range.py -m terraform -a destroy` 
+p.s. make sure you destroy your range once you are done with it to not incur further costs. run: `python attack_range.py -a destroy` 
