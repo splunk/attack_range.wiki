@@ -1,15 +1,43 @@
-
 ### Prerequisite
 1. `git clone https://github.com/splunk/attack_range && cd attack_range` clone project and cd into the project dir
 2. `pip install virtualenv && virtualenv -p python3 venv && source venv/bin/activate && pip install -r requirements.txt` create virtualenv and install requirements
 
-### Terraform configuration
+### Configuration
 1. `brew install terraform` install Terraform CLI on OSX [other platforms](https://www.terraform.io/downloads.html)
 2. Run Terraform init `cd terraform && terraform init && cd ..`  
 3. `brew install awscli`  install AWS CLI on OSX otherwise see: [guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
-4. `aws configure` configure your AWS CLI and credentials. Specify the same region, which you specified in attack-range.conf. 
-5. Generate a ssh keypair with `ssh-keygen`. This generates a keypair under the folder ~/.ssh/ with id_rsa and id_rsa.pub .
-6. Import the public key id_rsa.pub under the name **attack-range-key-pair** into AWS under EC2/Network & Security/Key Pairs. For more information visit the [documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) of AWS. Please use this keys only for attack range EC2 instances because they are used to identify the EC2 instances for stop and resume.
-7. Change splunk_admin_password and win_password in [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) (be sure to follow [the default windows password policy](https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/password-must-meet-complexity-requirements)) 
-8. Navigate to https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj and press "Continue to Subscribe" then "Accept Terms". This will allow official Ubuntu images to be used by your AWS account.
+4. Navigate to https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj and press "Continue to Subscribe" then "Accept Terms". This will allow official Ubuntu images to be used by your AWS account.
+5. generates ssh keys `ssh-keygen` with no passphrase
+6. go to AWS, and select your preferred region
+7. import public key in your AWS region:
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_keys_1.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_keys_2.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_keys_3.png)
+
+* create an AWS user with programmatic access, **make sure you safe the Access Key ID and AWS Secret Key, we will use it next**:
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_1.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_2.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_3.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_4.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_5.png)
+
+![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_6.png)
+
+* Run `aws configure` provide the credentials from the recently created user with programmatic access and region. 
+
+Finally edit [attack_range.conf](https://github.com/splunk/attack_range/wiki/attack_range.conf) to include your newly created [key name](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L13), region, and also update the [whitelist](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L17) and [password](https://github.com/splunk/attack_range/blob/develop/attack_range.conf#L32). 
+
+You can now build your first range using:
+
+`python attack_range.py -a build`
+
+p.s. make sure you destroy your range once you are done with it to not incur further costs. run: `python attack_range.py -a destroy` 
 
