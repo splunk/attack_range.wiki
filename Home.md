@@ -8,6 +8,7 @@ Or check out this [getting start guide](https://medium.com/@julian.wieg/splunk-a
 
 ### Environment
 * [Splunk Server](https://github.com/splunk/attack_range/wiki/Splunk-Server)
+* [Windows Infrastructure](https://github.com/splunk/attack_range/wiki/Windows-Infrastructure)
 
 ### Misc
 * [Cost Estimate](https://github.com/splunk/attack_range/wiki/Cost-Estimates)
