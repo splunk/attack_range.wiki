@@ -1,5 +1,5 @@
-# Cost Estimates for `--mode terraform`
-It is a difficult excercise to estimate the cost of any running infrastructure for the attack_range running on terraform because each user will use it differently. For our cost estimate we will mimic our experience and how we leverage the attack_range here at Splunk and what our rough costs are. 
+# Cost Estimates
+It is a difficult exercise to estimate the cost of any running infrastructure for the attack_range running because each user will use it differently. For our cost estimate we will mimic our experience and how we leverage the attack_range here at Splunk and what our rough costs are. 
 
 Typically each researcher in the Splunk research team will use the attack_range sporadically throughout the week when testing new develop detection's. Testing and developing new detection's is usually an iterative process and it typically involves running multiple attack simulations against the same range and evaluating the data generated. Typically we see this workflow take `3 hours~` on average per detection, and the typical attack_range configuration is:
 
