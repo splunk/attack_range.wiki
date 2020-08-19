@@ -17,7 +17,8 @@ pip install -r requirements.txt
 ```
 
 * generates ssh keys `ssh-keygen` with no passphrase
-* go to AWS, and select your prefered region
+* Navigate to https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj and press "Continue to Subscribe" then "Accept Terms". This will allow official Ubuntu images to be used by your AWS account.
+* go to AWS, and select your preferred region
 * import public key in your AWS region:
 
 ![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_keys_1.png)
