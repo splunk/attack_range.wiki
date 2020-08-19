@@ -1,3 +1,5 @@
+## DEPRECATED FEATURE - see branch https://github.com/splunk/attack_range/tree/data_stream_processor
+
 The attack_range can be configured in order to foward any events indexed by the Splunk search head to a [Splunk DSP](https://www.splunk.com/en_us/software/stream-processing.html) set's of nodes.  
 
 ### Requirements
