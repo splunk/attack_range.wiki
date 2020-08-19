@@ -1,4 +1,4 @@
-
+## DEPRECATED FEATURE - see branch https://github.com/splunk/attack_range/tree/mission_control
 The attack_range can be configured in integrate with [Splunk Mission Control] and run a prebuilt attack demo scenario. 
 NOTE: This is only available to users who have access to the Splunk Connect for Mission Control app
 
