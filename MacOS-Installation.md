@@ -1,6 +1,7 @@
 ### Prerequisite
 1. `git clone https://github.com/splunk/attack_range && cd attack_range` clone project and cd into the project dir
 2. `pip install virtualenv && virtualenv -p python3 venv && source venv/bin/activate && pip install -r requirements.txt` create virtualenv and install requirements
+3. You will need also to sign up for an AWS account [here](aws.amazon.com/free) 
 
 ### Configuration
 1. `brew install terraform` install Terraform CLI on OSX [other platforms](https://www.terraform.io/downloads.html)
