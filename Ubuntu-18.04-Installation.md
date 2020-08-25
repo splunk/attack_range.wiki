@@ -16,6 +16,11 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+* edit attack range configuration: You need to change the attack range password
+```
+cp attack_range.conf.template attack_range.conf
+vim attack_range.conf
+```
 * generates ssh keys `ssh-keygen` with no passphrase
 * Navigate to https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj and press "Continue to Subscribe" then "Accept Terms". This will allow official Ubuntu images to be used by your AWS account.
 * go to AWS, and select your preferred region
