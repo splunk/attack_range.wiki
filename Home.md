@@ -3,6 +3,7 @@
 ### Getting Started
 * [AWS Installing on Ubuntu](https://github.com/splunk/attack_range/wiki/AWS:-Ubuntu-18.04-Installation)
 * [AWS Installation on MacOS](https://github.com/splunk/attack_range/wiki/AWS:-MacOS-Installation)
+* [Azure Installation on MacOS](https://github.com/splunk/attack_range/wiki/Azure:-Mac-Installation)
 
 For more in depth guides check out the 📺 [Red Team village workshop](https://www.youtube.com/watch?v=YEnL8QfFlJI)
 
