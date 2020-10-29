@@ -1,8 +1,8 @@
 # Welcome to the attack_range wiki!
 
 ### Getting Started
-* [Installing on Ubuntu](https://github.com/splunk/attack_range/wiki/Ubuntu-18.04-Installation)
-* [Installation on MacOS](https://github.com/splunk/attack_range/wiki/MacOS-Installation)
+* [Installing on Ubuntu](https://github.com/splunk/attack_range/wiki/AWS:-Ubuntu-18.04-Installation)
+* [Installation on MacOS](https://github.com/splunk/attack_range/wiki/AWS:-MacOS-Installation)
 
 For more in depth guides check out the 📺 [Red Team village workshop](https://www.youtube.com/watch?v=YEnL8QfFlJI)
 
