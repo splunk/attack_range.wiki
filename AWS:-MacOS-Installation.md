@@ -7,7 +7,7 @@
 
 ### Rest of Configuration
 1. Install Terraform: Brew-install via `brew install terraform`, or download from this [link](https://www.terraform.io/downloads.html) 
-2. Initialize Terraform: `cd terraform && terraform init && cd ..`  
+2. Initialize Terraform: `cd terraform/aws && terraform init && cd ../..`  
 3. Install AWS CLI: `brew install awscli`, otherwise see the [guide on installing AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
 4. Enable use of Ubuntu images/virtual machines in your AWS account; go to this [link](https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj) and press "Continue to Subscribe" and then "Accept Terms".
 5. Prepare public-private SSH keys for access to AWS - at your local machine, use existing default keys (`id_rsa` and `id_rsa.pub` stored at `ACCOUNT_HOME_FOLDER/.ssh`), or generate a new SSH key pair via `ssh-keygen` with no passphrase
