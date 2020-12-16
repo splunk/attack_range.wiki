@@ -30,15 +30,15 @@ Finally, verify that access to AWS is configured successfully; make sure this co
 
 After configurations are complete, run Attack Range:
 
-`python attack_range.py -a build`
+`python attack_range.py build`
 
 Verify that the instance is present in AWS:
 
-`python attack_range.py -lm` 
+`python attack_range.py show` 
 
 Once done, shoot down Attack Range to save on AWS costs: 
 
-`python attack_range.py -a destroy` 
+`python attack_range.py destroy` 
 
 
 
