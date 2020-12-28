@@ -7,8 +7,6 @@
 
 For more in depth guides check out the 📺 [Red Team village workshop](https://www.youtube.com/watch?v=YEnL8QfFlJI)
 
-Or his [getting start guide](https://medium.com/@julian.wieg/splunk-attack-range-in-a-virtualized-ubuntu-guest-vm-guide-c6587f43c15) written by a hero in the community [@JulianWieg](https://twitter.com/JulianWieg)
-
 ### Environment
 * [Splunk Server](https://github.com/splunk/attack_range/wiki/Splunk-Server)
 * [Windows Infrastructure](https://github.com/splunk/attack_range/wiki/Windows-Infrastructure)
