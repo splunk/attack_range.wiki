@@ -8,7 +8,7 @@
 ### Rest of Configuration
 1. Install Terraform: Brew-install via `brew install terraform`, or download from this [link](https://www.terraform.io/downloads.html) 
 2. Initialize Terraform: `cd terraform/azure && terraform init && cd ../..`  
-3. Install Azure CLI: `brew install azure-cli`, otherwise see the [guide on installing Azure CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
+3. Install Azure CLI: `brew install azure-cli`, otherwise see the [guide on installing Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-macos)
 4. Prepare public-private SSH keys for access to Azure VMs - at your local machine, use existing default keys (`id_rsa` and `id_rsa.pub` stored at `ACCOUNT_HOME_FOLDER/.ssh`), or generate a new SSH key pair via `ssh-keygen` with no passphrase
 5. Login with Azure CLI by running the following command `az login`
 6. On your local machine, instantiate an Attack Range config file: `cp attack_range.conf.template attack_range.conf && vim attack_range.conf`. 
