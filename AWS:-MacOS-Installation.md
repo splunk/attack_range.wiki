@@ -10,6 +10,7 @@
 2. Initialize Terraform: `cd terraform/aws && terraform init && cd ../..`  
 3. Install AWS CLI: `brew install awscli`, otherwise see the [guide on installing AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
 4. Enable use of Ubuntu images/virtual machines in your AWS account; go to this [link](https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj) and press "Continue to Subscribe" and then "Accept Terms".
+4. Also enable use of Kali Linux from the AWS Marketplace if needed, by going to [this link](https://aws.amazon.com/marketplace/pp?sku=7lgvy7mt78lgoi4lant0znp5h) and again pressing "Continue to Subscribe" and "Accept Terms".
 5. Prepare public-private SSH keys for access to AWS - at your local machine, use existing default keys (`id_rsa` and `id_rsa.pub` stored at `ACCOUNT_HOME_FOLDER/.ssh`), or generate a new SSH key pair via `ssh-keygen` with no passphrase
 6. Configure the public key and preferred region into AWS (see  [Configuring a public key into AWS and selecting a preferred AWS region]( #configuring-a-public-key-into-aws-and-selecting-a-preferred-aws-region))
 7. Create a user account for programmatic access to Attack Range instances in AWS (see [Configuring a public key into AWS and selecting a preferred AWS region]( #configuring-a-public-key-into-aws-and-selecting-a-preferred-aws-region))
