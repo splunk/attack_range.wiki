@@ -10,4 +10,6 @@ You can now build your first range using:
 
 `python attack_range.py build`
 
-p.s. make sure you destroy your range once you are done with it to not incur further costs. run: `python attack_range.py destroy` 
+p.s. make sure you destroy your range once you are done with it to not incur further costs. run: `python attack_range.py destroy`. 
+
+Also if you get an error regarding Ubuntu AMI subscription navigate to https://aws.amazon.com/marketplace/pp?sku=3iplms73etrdhxdepv72l6ywj and press "Continue to Subscribe" then "Accept Terms". This will allow official Ubuntu images to be used by your AWS account. 
