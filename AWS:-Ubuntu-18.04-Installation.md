@@ -1,3 +1,5 @@
+# AWS: Ubuntu 18.04 Installation
+
 This will build a range automatically in Ubuntu 18.04, specifically tested on the [AMI](https://aws.amazon.com/marketplace/pp/Canonical-Group-Limited-Ubuntu-1804-LTS-Bionic/B07CQ33QKV). You will need also to sign up for an AWS account [here](aws.amazon.com/free) as a prerequisite. 
 
 1. Install all the project dependencies with this 1 liner: `source <(curl -s 'https://raw.githubusercontent.com/splunk/attack_range/develop/scripts/ubuntu_deploy.sh')`
