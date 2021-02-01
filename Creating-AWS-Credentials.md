@@ -14,3 +14,4 @@ In order for the attack_range to be built on AWS it requires a set of programmat
 
 ![](https://raw.githubusercontent.com/splunk/attack_range/develop/docs/attack_range_iam_6.png)
  
+*Make sure you save the Access Key ID and AWS Secret Key, we will use it next*
