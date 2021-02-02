@@ -33,7 +33,7 @@ This will build a range automatically in MacOS. You will need also to sign up fo
 * `public_key_path`, the path on your local machine to the public key you want to use
 * `region`, name of the preferred region in Azure
 
-### Running and turning off Attack Range instances
+## Running and turning off Attack Range instances
 
 After configurations are complete, run Attack Range:
 
