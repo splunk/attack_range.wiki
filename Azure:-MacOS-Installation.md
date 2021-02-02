@@ -1,3 +1,15 @@
+## Automated installation
+
+This will build a range automatically in MacOS. You will need also to sign up for an Azure account [here](https://azure.microsoft.com/en-us/free) as a prerequisite
+
+1. Install all the project dependencies with this 1 liner: `source <(curl -s 'https://raw.githubusercontent.com/splunk/attack_range/develop/scripts/macos_deploy_azure.sh')`
+2. Run `aws configure` to configure your credentials on the local machine. 
+3. Finally configure your attack_range by running `python attack_range.py configure`
+4. Build Attack Range `python attack_range.py build`
+
+
+## Manual installation
+
 ### Prerequisite
 1. Obtain a copy of the Attack Range on your local computer. For example, this can be done by copying or cloning Attack Range from GitHub:
  `git clone https://github.com/splunk/attack_range`
