@@ -32,3 +32,17 @@ This will build a range automatically in MacOS. You will need also to sign up fo
 * `private_key_path`, the path on your local machine to the private key you want to use 
 * `public_key_path`, the path on your local machine to the public key you want to use
 * `region`, name of the preferred region in Azure
+
+### Running and turning off Attack Range instances
+
+After configurations are complete, run Attack Range:
+
+`python attack_range.py build`
+
+Verify that the instance is present in Azure:
+
+`python attack_range.py show`
+
+Once done, shoot down Attack Range to save on Azure costs:
+
+`python attack_range.py destroy`
