@@ -32,7 +32,7 @@ In this Scenario, we pass an existing Attack Range configuration file from the h
 
 ## Scenario 3: Bring your own configuration & access tokens
 
-In the last scenario we pass a local configuration file as well as the existing local cloud provider tokens using docker volumes to build a range.
+In the last scenario we pass a local configuration file as well as the existing local cloud provider tokens (Aws or Azure) using docker volumes to build a range.
 
     [*nix host computer]
     $ docker pull splunk/attack_range
@@ -43,4 +43,4 @@ In the last scenario we pass a local configuration file as well as the existing 
     $ docker run -it -v ${HOME}\.aws:/root/.aws -v ${HOME}\.azure:/root/.azure -v ${PWD}:/attack_range/config splunk/attack_range
 
     [Docker container]
-    # python attack_range.py --config config/attack_range.conf show
+    # python attack_range.py --config config/attack_range.conf build
