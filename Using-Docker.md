@@ -1,7 +1,7 @@
 
 The Attack Range can also be run from a [docker container](https://hub.docker.com/r/splunk/attack_range). This minimizes the dependencies and packages you would otherwise have to install to build a lab environment for adversary simulation & detection engineering research.
 
-This article describes tree different scenarios to use the container.
+This article describes three different scenarios to use the container.
 
 **Note:** Make sure to only delete the container when your Attack Range environment has been destroyed. You would otherwise lose the terraform state files and would have to delete all the created resources manually.
 
