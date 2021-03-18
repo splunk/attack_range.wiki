@@ -1,5 +1,5 @@
 
-The Attack Range can also be run from a docker container. This minimizes the dependencies and packages you would otherwise have to install to build a lab environment for adversary simulation & detection engineering research.
+The Attack Range can also be run from a [docker container](https://hub.docker.com/r/splunk/attack_range). This minimizes the dependencies and packages you would otherwise have to install to build a lab environment for adversary simulation & detection engineering research.
 
 This article describes tree different scenarios to use the container.
 
@@ -7,9 +7,9 @@ This article describes tree different scenarios to use the container.
 
 ## Scenario 1: Docker Standalone
 
-In he first scenario, we don't pass any settings from our host computer and execute everything from the docker container including creating a configuration file and setting up the cloud provider tokens to build a range.
+In the first scenario, we don't pass any settings from our host computer and execute everything from the docker container including creating a configuration file and setting up the cloud provider tokens to build a range.
 
-    [*nix computer]
+    [Host computer]
     $ docker pull splunk/attack_range
     $ docker run -it splunk/attack_range
 
@@ -34,7 +34,7 @@ In this Scenario, we pass an existing Attack Range configuration file from the h
 
 In the last scenario we pass a local configuration file as well as the existing local cloud provider tokens using docker volumes to build a range.
 
-    [*nix computer]
+    [*nix host computer]
     $ docker pull splunk/attack_range
     $ docker run -it -v ~/.aws:/root/.aws -v ~/.azure:/root/.azure -v ${PWD}:/attack_range/config splunk/attack_range
 
