@@ -5,13 +5,13 @@ Make sure to only delete the container when your Attack Range environment has be
 
 This article describes tree different scenarios to use the container.
 
-## Scenario 1: Standalone Docker
+## Scenario 1: Docker Standalone
 
-In he first scenario, we don't pass any settings from our host computer and execute everything from docker including creating a configuration file and setting up the cloud provider tokens.
+In he first scenario, we don't pass any settings from our host computer and execute everything from the docker container including creating a configuration file and setting up the cloud provider tokens to build a range.
 
-    [Host computer]
+    [*nix computer]
     $ docker pull splunk/attack_range
-    $ docker run -it splunkj/attack_range
+    $ docker run -it splunk/attack_range
 
     [Docker container]
     # aws configure ( or az login )
@@ -30,17 +30,17 @@ In this Scenario, we pass an existing Attack Range configuration file from the h
     # aws configure ( or az login )
     # python attack_range.py --config config/attack_range.conf build
 
-## Scenario 3: Pass all the things
+## Scenario 3: Bring your own configuration & access tokens
 
-In the last scenario we pass a local configuration file as well as the existing local cloud provider tokens using docker volumes.
+In the last scenario we pass a local configuration file as well as the existing local cloud provider tokens using docker volumes to build a range.
 
-    [Linux computer]
+    [*nix computer]
     $ docker pull splunk/attack_range
-    $ docker run -it -v ~/.aws:/root/.aws -v ~/.azure:/root/.azure -v ${PWD}:/attack_range/config mvelazco/attack_range
+    $ docker run -it -v ~/.aws:/root/.aws -v ~/.azure:/root/.azure -v ${PWD}:/attack_range/config splunk/attack_range
 
     [Windows host computer]
     $ docker pull splunk/attack_range
-    $ docker run -it -v ${HOME}\.aws:/root/.aws -v ${HOME}\.azure:/root/.azure -v ${PWD}:/attack_range/config mvelazco/attack_range
+    $ docker run -it -v ${HOME}\.aws:/root/.aws -v ${HOME}\.azure:/root/.azure -v ${PWD}:/attack_range/config splunk/attack_range
 
     [Docker container]
     # python attack_range.py --config config/attack_range.conf show
