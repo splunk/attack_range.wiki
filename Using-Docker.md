@@ -30,7 +30,7 @@ In this Scenario, we pass an existing Attack Range configuration file from the h
     # aws configure ( or az login )
     # python attack_range.py --config config/attack_range.conf build
 
-## Scenario 3: Bring your own configuration & access tokens
+## Scenario 3: Bring your own configuration, access tokens & SSH keys
 
 In the last scenario we pass a local configuration file, the existing local cloud provider tokens (Aws or Azure) and the local SSH keys using docker volumes to build a range.
 
