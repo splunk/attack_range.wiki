@@ -1,3 +1,5 @@
+This AWS IAM policy breaks down a set of permissions needed:
+
 {
     "Version": "2012-10-17",
     "Statement": [
