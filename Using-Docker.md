@@ -1,5 +1,5 @@
 
-The Attack Range can also be run from a [docker container](https://hub.docker.com/repository/docker/splunk/attack_range). This minimizes the dependencies and packages you would otherwise have to install to build a lab environment for adversary simulation & detection engineering research.
+The Attack Range can also be run from a [docker container](https://hub.docker.com/r/splunk/attack_range). This minimizes the dependencies and packages you would otherwise have to install to build a lab environment for adversary simulation & detection engineering research.
 
 This article describes three different scenarios to use the container.
 
