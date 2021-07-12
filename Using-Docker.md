@@ -15,7 +15,7 @@ In the first scenario, we don't pass any settings from our host computer and exe
 
     [Docker container]
     # aws configure ( or az login )
-    # python attack_range.py configuration
+    # python attack_range.py configure
     # python attack_range.py build
 
 ## Scenario 2: Bring your own configuration
