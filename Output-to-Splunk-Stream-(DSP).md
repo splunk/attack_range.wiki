@@ -68,19 +68,14 @@ In your splunk BA account, you need to follow the series of `scloud` commands to
 
 Below is the scloud configuration commands:
 
-`
+```
 scloud config reset
-
 scloud config set --key host-url --value https://research.api.staging.scs.splunk.com
-
 scloud config set --key tenant --value research
-
 scloud config set --key username --value splunk-email@splunk.com
-
 scloud context set --tenant research --key access_token --value {Access Token}
-
-scloud identity validate-token --tenant {tenant name}`
-
+scloud identity validate-token --tenant {tenant name}
+```
 
 notes: 
 * splunk-email@splunk.com is your BA email user account
