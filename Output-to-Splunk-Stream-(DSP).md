@@ -3,10 +3,12 @@ The attack_range can be configured in order to forward any events indexed by the
 ### Requirements
 * a DSP cluster with nodes listening on port 9997 which the attack_range network can reach
 * a forwarder client key pair needs to be generated (example: `my_forwarder-keys.pem`). Find more information on how to generate a forwarder client cert here: https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Generate_a_client_certificate_for_the_DSP_Forwarders_service
+* a `scloud` application to configure DSP settings and to forward or upload the generated client key pair certificate. scloud release build can be downloaded here: https://github.com/splunk/splunk-cloud-sdk-go
 
-### How To:
-#### 1. Generate your Certificate
-The first step is to generate a forwarder client key pair certificate (example: `my_forwarder-keys.pem`). 
+
+
+
+
 Find more information on how to generate a forwarder client cert here: https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Generate_a_client_certificate_for_the_DSP_Forwarders_service
 
 
