@@ -47,3 +47,10 @@ useACK=true
 indexAndForward = true
 ```
 
+
+### Step by Step Attack Range -> DSP Configuration
+#### 1. Download `scloud` Application
+
+This application is needed to configure BA/DSP settings and to forward the generated certificate later. 
+`scloud`released can be downloaded here: https://github.com/splunk/splunk-cloud-sdk-go
+
