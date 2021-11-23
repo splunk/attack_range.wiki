@@ -78,6 +78,6 @@ scloud identity validate-token --tenant {tenant name}```
 
 
 notes: 
-* **splunk-email@splunk.com** is your BA email user account
-* **{Access Token}** is your access token that can also be seen in `settings` menu of the BA console.
-* **{tenant name}** is the tenant where your account is registered.
+* splunk-email@splunk.com is your BA email user account
+* {Access Token} is your access token that can also be seen in `settings` menu of the BA console.
+* {tenant name} is the tenant where your account is registered.
