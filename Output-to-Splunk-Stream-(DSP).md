@@ -84,3 +84,11 @@ notes:
 
 
 #### 4 Follow Attack Range Configuration mentioned earlier. [attack_range.conf configuration](https://github.com/splunk/attack_range/wiki/Output-to-Splunk-Stream-(DSP)#configure)
+
+#### 5. Test if there is a telemetry coming from your attack range machine going to BA.
+* The simple way to check this is by looking for the host name of the machine in your attack range that should be connected in BA example “win-dc-970”.
+* Create or clone a pipeline for your testing. If you decided to create a pipeline choose “Data Stream Firehose”
+* Then start to preview the created pipeline. If you saw the host machine name of your attack range, it means your attack range is successfully connected or sending a telemetry event to BA now.
+
+
+
