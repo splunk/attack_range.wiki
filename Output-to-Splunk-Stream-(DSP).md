@@ -55,5 +55,8 @@ This application is needed to configure BA/DSP settings and to forward the gener
 `scloud`released can be downloaded here: https://github.com/splunk/splunk-cloud-sdk-go
 
 
+#### 2. Generate your Certificate and upload it using `scloud`.
 
+As mentioned in `requirements` you need to generate forwarder client key pair certificate (example: `my_forwarder-keys.pem`) that will be forwarded in DSP and will be part of `attack_range.conf`. 
 
+Find more information on how to generate a forwarder client cert here: https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Generate_a_client_certificate_for_the_DSP_Forwarders_service
