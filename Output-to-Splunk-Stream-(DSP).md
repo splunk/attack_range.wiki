@@ -81,3 +81,6 @@ notes:
 * splunk-email@splunk.com is your BA email user account
 * {Access Token} is your access token that can also be seen in `settings` menu of the BA console.
 * {tenant name} is the tenant where your account is registered.
+
+
+#### 4 Follow Attack Range Configuration mentioned in earlier. [configure](https://github.com/splunk/attack_range/wiki/Output-to-Splunk-Stream-(DSP)#configure)
