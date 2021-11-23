@@ -83,4 +83,4 @@ notes:
 * `{tenant name}` is the tenant where your account is registered.
 
 
-#### 4 Follow Attack Range Configuration mentioned in earlier. [configure](https://github.com/splunk/attack_range/wiki/Output-to-Splunk-Stream-(DSP)#configure)
+#### 4 Follow Attack Range Configuration mentioned earlier. [configure](https://github.com/splunk/attack_range/wiki/Output-to-Splunk-Stream-(DSP)#configure)
