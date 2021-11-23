@@ -74,10 +74,13 @@ Below is the scloud configuration commands:
 
 `scloud config set --key tenant --value research`
 
-`scloud config set --key username --value splunk-email@splunk.com` : take note that `splunk-email@splunk.com`is your BA email user account
+notes: `splunk-email@splunk.com`is your BA email user account
+`scloud config set --key username --value splunk-email@splunk.com` 
 
-`scloud context set --tenant research --key access_token --value {Access Token}` : take note that {Access Token} is your access token that can also be seen in `settings` menu of the BA console.
+notes: {Access Token} is your access token that can also be seen in `settings` menu of the BA console.
+`scloud context set --tenant research --key access_token --value {Access Token}`  
 
-`scloud identity validate-token --tenant {tenant name}` : take note that `{tenant name}` is the tenant where your account is registered.
+notes: `{tenant name}` is the tenant where your account is registered.
+`scloud identity validate-token --tenant {tenant name}` : 
 
 
