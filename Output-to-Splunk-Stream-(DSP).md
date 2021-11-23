@@ -59,4 +59,25 @@ This application is needed to configure BA/DSP settings and to forward the gener
 
 As mentioned in `requirements` you need to generate forwarder client key pair certificate (example: `my_forwarder-keys.pem`) that will be forwarded in DSP and will be part of `attack_range.conf`. 
 
-Find more information on how to generate a forwarder client cert here: https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Generate_a_client_certificate_for_the_DSP_Forwarders_service
+Find more information on how to generate a forwarder client cert and forward it in DSP here: https://docs.splunk.com/Documentation/DSP/1.1.0/Data/Forwarder#Generate_a_client_certificate_for_the_DSP_Forwarders_service
+
+
+#### 3. Configure BA console settings using `scloud`.
+
+In your splunk BA account, you need to follow the series of `scloud` commands to configure your BA with your token. 
+
+Below is the scloud configuration commands:
+
+`scloud config reset`
+
+`scloud config set --key host-url --value https://research.api.staging.scs.splunk.com`
+
+`scloud config set --key tenant --value research`
+
+`scloud config set --key username --value splunk-email@splunk.com` : take note that `splunk-email@splunk.com`is your BA email user account
+
+`scloud context set --tenant research --key access_token --value {Access Token}` : take note that {Access Token} is your access token that can also be seen in `settings` menu of the BA console.
+
+`scloud identity validate-token --tenant {tenant name}` : take note that `{tenant name}` is the tenant where your account is registered.
+
+
