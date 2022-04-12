@@ -13,3 +13,6 @@ For more in depth guides check out the 📺 [Red Team village workshop](https://
 
 ### Misc
 * [Cost Estimate](https://github.com/splunk/attack_range/wiki/Cost-Estimates)
+
+### Troubleshooting
+* [Troubleshooting on AWS](https://github.com/splunk/attack_range/wiki/AWS:-Troubleshooting)
