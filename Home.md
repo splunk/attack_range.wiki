@@ -7,6 +7,9 @@
 
 For more in depth guides check out the 📺 [Red Team village workshop](https://www.youtube.com/watch?v=YEnL8QfFlJI)
 
+### Configurations
+* [AWS/Azure Additional configuration options](https://github.com/splunk/attack_range/wiki/Configurations)
+
 ### Environment
 * [Splunk Server](https://github.com/splunk/attack_range/wiki/Splunk-Server)
 * [Windows Infrastructure](https://github.com/splunk/attack_range/wiki/Windows-Infrastructure)
