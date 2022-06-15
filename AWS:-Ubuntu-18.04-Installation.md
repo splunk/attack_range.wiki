@@ -1,4 +1,4 @@
-This will build a range automatically in Ubuntu 18.04 and Ubuntu 20.04. You will need also to sign up for an AWS account [here](https://aws.amazon.com/free) as a prerequisite. 
+This will build a range automatically in Ubuntu 18.04, 20.04 and Ubuntu 22.04. You will need also to sign up for an AWS account [here](https://aws.amazon.com/free) as a prerequisite. 
 
 1. Install all the project dependencies with this 1 liner: `source <(curl -s 'https://raw.githubusercontent.com/splunk/attack_range/develop/scripts/ubuntu_deploy.sh')`
 
