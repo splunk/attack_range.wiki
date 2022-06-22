@@ -14,3 +14,17 @@ A few things to note from this architecture:
 When an Splunk Attack Range is configured it will need to know the auto generated `accountEmail` to connect to. This can be obtained via the Prelude Operator client via clicking on **Connect** ->  **Deploy Manual Redirectors**, see screenshot below for an example.
 
 <img width="1440" alt="image" src="https://user-images.githubusercontent.com/1476868/174924831-9bb9db96-a59e-4090-9ca7-f563ed4af074.png">
+
+Once an Attack Range has successfully been built with Prelude Operator the `show` command will include a token and FQDN like below:
+
+```
+Access Prelude Operator UI via:
+	redirector FQDN > 18.225.27.90
+	Token: fbe9254b-5fb8-44d2-a02c-31e0a10f62c9
+```
+
+This should then be inserted in the **Deploy Manual Redirectors** form on the locally installed Operator, click on `Add` to be able to attack these hosts via Operator. If all worked well you should end up with a list of hosts and a purple "Your are connected" message above  available like the screenshot below.
+
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/1476868/174928203-d51fb6d5-7637-479e-b3bb-b4c5cba11767.png">
+
+
