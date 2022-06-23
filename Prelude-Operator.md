@@ -1,6 +1,6 @@
 ### Introduction
 
-Prelude Operator can be automatically configured and deployed with a Splunk Attack Range allowing a user to easily launch attacks via operator on a running range using the pre-installed Penuma agents. To get started with Prelude follow these simple steps:
+Prelude Operator can be automatically configured and deployed with a Splunk Attack Range allowing a user to easily launch attacks via Operator on a running range using the pre-installed Penuma agents. To get started with Prelude follow these simple steps:
 
 1. Install [Prelude Operator](https://www.prelude.org/download) on your local machine
 2. Configure an attack range with Prelude, provide the [accountEmail](#Prelude-accountEmail)
