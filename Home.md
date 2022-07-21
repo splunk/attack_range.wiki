@@ -1,7 +1,7 @@
 # Welcome to the attack_range wiki!
 
 ### Getting Started
-* [AWS Installing on Ubuntu](https://github.com/splunk/attack_range/wiki/AWS:-Ubuntu-18.04-Installation)
+* [AWS Installing on Ubuntu](https://github.com/splunk/attack_range/wiki/AWS:-Ubuntu-Installation)
 * [AWS Installation on MacOS](https://github.com/splunk/attack_range/wiki/AWS:-MacOS-Installation)
 * [Azure Installation on MacOS](https://github.com/splunk/attack_range/wiki/Azure:-MacOS-Installation)
 
