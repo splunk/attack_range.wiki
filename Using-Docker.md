@@ -20,7 +20,7 @@ In the first scenario, we don't pass any settings from our host computer and exe
 
 ## Scenario 2: Bring your own configuration
 
-In this Scenario, we pass an existing Attack Range configuration file from the host computer to the container using docker volumes. We still need to manually configure the cloud provider tokens to build a range.
+In this scenario, we pass an existing Attack Range configuration file from the host computer to the container using docker volumes. We still need to configure the cloud provider tokens to build a range manually.
 
     [Host computer]
     $ docker pull splunk/attack_range
@@ -28,18 +28,18 @@ In this Scenario, we pass an existing Attack Range configuration file from the h
 
     [Docker container]
     # aws configure ( or az login )
-    # python attack_range.py --config config/attack_range.conf build
+    # python attack_range.py --config config/attack_range.yml build
 
 ## Scenario 3: Bring your own configuration, access tokens & SSH keys
 
-In the last scenario we pass a local configuration file, the existing local cloud provider tokens (Aws or Azure) and the local SSH keys using docker volumes to build a range.
+In the last scenario, we pass a local configuration file, the existing local cloud provider tokens (Aws or Azure), and the local SSH keys using docker volumes to build a range.
 
     [*nix host computer and AWS]
     $ docker pull splunk/attack_range
     $ docker run -it -v ~/.aws:/root/.aws -v ~/.ssh:/root/.ssh -v ${PWD}:/attack_range/config splunk/attack_range
 
     [*nix host computer and Azure]
-    $ docker pull splunkresearch/attack_range
+    $ docker pull splunk/attack_range
     $ docker run -it  -v ~/.azure:/root/.azure -v ~/.ssh:/root/.ssh -v ${PWD}:/attack_range/config splunk/attack_range
 
     [Windows host computer and AWS]
@@ -51,4 +51,4 @@ In the last scenario we pass a local configuration file, the existing local clou
     $ docker run -it -v ${HOME}\.azure:/root/.azure -v ${HOME}\.ssh:/root/.ssh -v ${PWD}:/attack_range/config splunk/attack_range
 
     [Docker container]
-    # python attack_range.py --config config/attack_range.conf build
+    # python attack_range.py --config config/attack_range.yml build
